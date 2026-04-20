@@ -1,4 +1,4 @@
-# 📝 Todo App — React + FastAPI + SQLite
+# Todo App — React + FastAPI + SQLite
 
 Aplicación de tareas fullstack con frontend en React y backend en FastAPI.
 
